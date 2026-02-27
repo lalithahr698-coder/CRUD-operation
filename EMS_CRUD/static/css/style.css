@@ -1,0 +1,28 @@
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color:hotpink;
+    padding: 40px;
+}
+h1 {
+    color: rgb(148, 26, 205);
+}
+h2 {
+    color: rgb(187, 30, 199);
+}
+th {
+    color: white;
+}
+form {
+    background-color: thistle;
+    padding: 20px;
+    border-radius: 8px;
+    width: 400px;
+}
+button {
+    background-color: rgb(187, 30, 199);
+    color: wheat;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
